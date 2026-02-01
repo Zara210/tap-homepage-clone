@@ -1,0 +1,92 @@
+.restricoes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #2c2c2c;
+    border-top: 0.0625em solid #e0e0e0;
+    border-bottom: 0.0625em solid #e0e0e0; 
+    border-radius: 0.9375em; 
+    padding: 1.25em ;
+    width: 90%;
+    max-width: 31.25em;
+    margin: 0.3125em auto; 
+}
+
+.restricoes img {
+    width: 50%; 
+    height: auto;
+    margin-bottom: 1em;
+}
+
+.restricoes h1 {
+    font-family: "Montserrat", "Open Sans", Helvetica, Arial, sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 0;
+    margin-bottom: 0.5em; 
+    width: 80%;
+
+}
+
+.restricoes p {
+    font-family: "Lato", "Lucida Grande", Tahoma, sans-serif;
+    font-size: 1.1rem;
+    margin: 0;
+    margin-bottom: 1em;
+}
+
+.restricoes button {
+    display: block; 
+    width: 80%; 
+    padding: 0.9375em 1.25em;
+    background-color: #72be44;
+    color: #2c2c2c;
+    font-family: 'Lato', 'Lato-local-backup', 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.3125em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 1em auto;
+}
+
+
+.restricoes button:hover {
+    background-color: #9ee851;
+}
+
+
+@media screen and (min-width: 768px) {
+    .restricoes {
+      display: flex;
+      flex-direction: row;
+      margin-top: 5em;
+      margin-bottom: 1em;
+      gap: 0.5em;
+      padding: 1.5em;
+      box-shadow: 0 0.25em 0.625em rgba(0, 0, 0, 0.1), 0 0.25em 0.9375em rgba(0, 0, 0, 0.15);
+      max-width: 74.375em;
+    }
+  
+    .restricoes img {
+      width: 9.6875em;
+      height: auto;
+      margin-right: 1em;
+    }
+  
+    .restricoes > div {
+      display: flex;
+      flex: 1;
+      justify-content: center;
+      align-items: center;
+      gap: 1em;
+    }
+  
+    .restricoes button {
+        width:12em ;
+        height: auto;
+        font-weight: bold;
+    }
+  }
+  

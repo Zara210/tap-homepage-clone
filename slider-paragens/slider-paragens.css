@@ -1,0 +1,272 @@
+.paragens-pc{
+    display: none;
+}
+
+.ver-mais{
+    display: none;
+    cursor: pointer;
+}
+
+.header-slider-paragens{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1em;
+    font-size: 1rem;
+    max-width: 73em; 
+    width: 100%;
+}
+
+.header-slider-paragens h1 {
+    display: none;
+}
+
+.header-slider-paragens h1,
+.paragens-select{
+    font-size: 1rem;
+    color:#127045;
+    font-weight: bold;
+    font-family: 'Lato', "Lucida Grande", Tahoma, sans-serif;
+}
+
+.paragens-select{
+    border: 0.0625em solid #127045;
+    padding: 0.6125em;
+    border-radius: 2.5em;
+    cursor: pointer;
+}
+
+.paragens-select option {
+    color: black;
+    text-decoration: none;
+}
+
+.slider-paragens {
+    position: relative;
+    margin: 1em 1em 0 1em;
+    overflow: hidden; 
+    border-radius: 0.5em;
+    cursor: pointer;
+    user-select: none;
+}
+
+.slider-wrapper-paragens{
+    display: flex;
+    transition: transform 0.3s ease;
+    width: 300%; 
+}
+
+.slide-paragens{
+    width: 100%;
+    height: 100%; 
+    position: relative; 
+}
+
+
+.slider-conteudo-paragens,
+.paragem-conteudo {
+    display: flex;
+    width: 100%;
+    border-radius: 0.5em;
+    margin-bottom: 0.625em;
+    box-shadow: 0 0.3125em 0.125em rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    
+}
+
+
+.slider-conteudo-paragens img,
+.paragem-conteudo img {
+    width: 6.25em; 
+    height: auto;
+    border-top-left-radius: 0.5em; 
+    border-bottom-left-radius: 0.5em; 
+    transition: transform 0.3s ease;
+}
+
+.slider-conteudo-paragens:hover img,
+.paragem-conteudo:hover img {
+    transform: scale(1.1); 
+}
+
+
+
+.texto-paregem {
+    display: flex; 
+    justify-content: space-between; 
+    width: 100%; 
+    font-family: 'Lato', "Lucida Grande", Tahoma, sans-serif;
+}
+
+.paragem-slider h1{
+    padding-top: 1em;
+    padding-left: 1em;
+    font-size: 1rem;
+
+}
+
+.texto-paregem p{
+    padding-left: 1em;
+    font-size: 1em;
+    color: #5b5b5b; 
+}
+
+
+
+
+.preco-paragem h1{
+    padding-left: 1em;
+    font-size: 1rem;
+
+}
+
+.preco-paragem p{
+    padding: 0.8em 0 0.1em 0;
+    margin-right: 1em;
+}
+
+.ver-mais-paragens {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ver-mais-paragens h1{
+    margin-top: 2em;
+    font-size: 1.2rem;
+    color:#2c2c2c;
+    font-family: "Montserrat", "Open Sans", Helvetica, Arial, sans-serif;
+}
+
+.ver-mais-paragens .ver-tudo{               
+    width: 100%;              
+    padding: 0.5em 1.25em;  
+    background-color: #72be44;
+    color: #2c2c2c;
+    font-family: 'Lato', 'Lato-local-backup', 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.3125em;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+    margin: 1em 0;
+}
+
+.ver-mais-paragens .ver-tudo:hover{
+    background-color: #9ee851;
+}
+
+
+.ver-mais-paragens .mapa-destinos  {
+    width: 100%;
+    padding: 0.625em 1.25em;
+    background-color: white;
+    color: #127045;
+    font-family: 'Lato', 'Lato-local-backup', 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    border: 0.0625em solid #127045; 
+    border-radius: 0.3125em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+.ver-mais-paragens .mapa-destinos:hover {
+    background-color: #127045;
+    color: white;
+}
+
+.indicadores-paragens,
+.indicadores-sugestao {
+    bottom: 1.5625em;
+    left: 0.9375em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75em;
+    margin: 1em 0 2em;
+}
+
+.indicador-paragem,
+.indicador-sugestao  {
+    width: 0.5em;
+    height: 0.5em;
+    background-color: #9fe85191;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.indicador-paragem.ativo,
+.indicador-sugestao.ativo {
+    width: 1.25em;
+    height: 0.5em;
+    border-radius: 1.25em;
+    background-color: #9ee851;
+}
+
+
+@media screen and (min-width:768px) {
+    
+    .header-slider-paragens{
+        margin: 2em auto;
+    }
+
+    .header-slider-paragens h1 {
+        display: flex;
+        margin-right: 3em;
+        cursor: pointer;
+    }
+
+    .header-slider-paragens h1:hover {
+        text-decoration: underline;
+    }
+
+    .slider-paragens{
+        display: none;
+    }
+    
+    .indicadores-paragens{
+        display: none;
+    }
+
+    .paragens-pc{
+        margin: 1em;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 1.875em;
+        max-width: 73em;
+    }
+
+    .ver-mais{
+        display: flex;
+        justify-content: center;
+        margin: 1em auto;
+        padding: 0.5em 2em;
+        font-family: 'Lato', "Lucida Grande", Tahoma, sans-serif;
+        font-size: 1rem;
+        font-weight: bold;
+        background-color: white;
+        border: 0.0625em solid #127045;
+        border-radius: 0.3125em;
+        transition: all 0.3s ease;
+        color: #127045;
+    }
+
+    .ver-mais:hover {
+        background-color: #127045;
+        color: white;
+    }
+
+}
+
+@media screen and (min-width:1220px) {
+    
+    .paragens-pc{
+        width: 100%;
+        margin: 0 auto;
+    }
+}
